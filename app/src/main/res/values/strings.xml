@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Better Life</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_study">Study</string>
+    <string name="tab_fitness">Fitness</string>
+    <string name="tab_planner">Planner</string>
+    <string name="tab_life">Life</string>
+    <string name="settings_title">Settings</string>
+    <string name="back">Back</string>
+    <string name="open_settings">Open settings</string>
+    <string name="quick_add">Quick add</string>
+    <string name="toggle_theme">Toggle theme</string>
+</resources>
